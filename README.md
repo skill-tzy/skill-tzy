@@ -24,11 +24,11 @@ Informatics student & SecDevOps engineer building web platforms, automation work
 
 ## Latest CISA KEV & EPSS Snapshot
 <!-- KEV-INTEL-LIST:START -->
-_Last synced: 2026-12-25 09:27 WIB — Total KEV: **1867** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
+_Last synced: 2026-12-26 02:29 WIB — Total KEV: **1867** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
 
-- **`CVE-2026-125615`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.74634`)
-- **`CVE-2026-156441`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.01404`)
-- **`CVE-2026-144980`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.01172`)
-- **`CVE-2026-156442`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.00868`)
-- **`CVE-2026-138442`** — ServiceNow / ServiceNow AI Platform (added `2026-12-22`, EPSS `0.02836`)
+- **`CVE-2026-125615`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.82460`)
+- **`CVE-2026-156441`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.01624`)
+- **`CVE-2026-144980`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.01298`)
+- **`CVE-2026-156442`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.01143`)
+- **`CVE-2026-138442`** — ServiceNow / ServiceNow AI Platform (added `2026-12-22`, EPSS `0.03128`)
 <!-- KEV-INTEL-LIST:END -->
