@@ -15,10 +15,20 @@ Informatics student & SecDevOps engineer building web platforms, automation work
 
 ## Latest Blog Posts (`infosesepuh.blogspot.com`)
 <!-- BLOG-POST-LIST:START -->
-- Updating automatically via GitHub Actions...
+- [[CTF Write-Up] Unauthenticated RCE pada GeoServer (CVE-2024-36401): Memanfaatkan Celah OGC Filter](https://infosesepuh.blogspot.com/2026/07/ctf-write-up-unauthenticated-rce-pada.html) (2026-07-13)
+- [[CTF Write-Up] Eksploitasi SSTI pada Flask/Jinja2: Dari Sandbox Escape hingga Remote Code Execution (RCE)](https://infosesepuh.blogspot.com/2026/07/ctf-write-up-eksploitasi-ssti-pada.html) (2026-07-13)
+- [[CTF Write-Up] Eksploitasi Kerentanan React (CVE-2025-55182): Bypass Frontend via Parameter Interception](https://infosesepuh.blogspot.com/2026/07/ctf-write-up-eksploitasi-kerentanan.html) (2026-07-13)
+- [[CTF Write-Up] Eksploitasi RCE pada CMS Joomla: Dari Metasploit hingga Web Defacement](https://infosesepuh.blogspot.com/2026/07/ctf-write-up-eksploitasi-rce-pada-cms.html) (2026-07-13)
+- [[CTF Write-Up] Eksploitasi Django ORM Injection (CVE-2022-34265) & Information Disclosure](https://infosesepuh.blogspot.com/2026/07/ctf-write-up-eksploitasi-django-orm.html) (2026-07-12)
 <!-- BLOG-POST-LIST:END -->
 
 ## Latest CISA KEV & EPSS Snapshot
 <!-- KEV-INTEL-LIST:START -->
-- Updating automatically from `skill-tzy/kev-epss-tracker`...
+_Last synced: 2026-12-25 09:27 WIB — Total KEV: **1867** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
+
+- **`CVE-2026-125615`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.74634`)
+- **`CVE-2026-156441`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.01404`)
+- **`CVE-2026-144980`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.01172`)
+- **`CVE-2026-156442`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.00868`)
+- **`CVE-2026-138442`** — ServiceNow / ServiceNow AI Platform (added `2026-12-22`, EPSS `0.02836`)
 <!-- KEV-INTEL-LIST:END -->
