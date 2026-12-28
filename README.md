@@ -24,11 +24,11 @@ Informatics student & SecDevOps engineer building web platforms, automation work
 
 ## Latest CISA KEV & EPSS Snapshot
 <!-- KEV-INTEL-LIST:START -->
-_Last synced: 2026-12-28 01:38 WIB — Total KEV: **1867** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
+_Last synced: 2026-12-29 06:34 WIB — Total KEV: **1870** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
 
+- **`CVE-2026-139968`** — Six Apart / Movable Type (added `2026-12-28`, EPSS `0.02231`)
+- **`CVE-2026-152654`** — SonicWall / SMA1000 Appliances (added `2026-12-28`, EPSS `0.01991`)
+- **`CVE-2026-155261`** — Rocket Software / Rocket Terminal Emulator (added `2026-12-28`, EPSS `0.00584`)
 - **`CVE-2026-125615`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.82460`)
-- **`CVE-2026-156441`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.01624`)
-- **`CVE-2026-144980`** — Six Apart / Movable Type (added `2026-12-23`, EPSS `0.01298`)
-- **`CVE-2026-156442`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.01143`)
-- **`CVE-2026-138442`** — ServiceNow / ServiceNow AI Platform (added `2026-12-22`, EPSS `0.03327`)
+- **`CVE-2026-156441`** — Quantum / CatDV (added `2026-12-23`, EPSS `0.03033`)
 <!-- KEV-INTEL-LIST:END -->
