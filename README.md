@@ -24,11 +24,11 @@ Informatics student & SecDevOps engineer building web platforms, automation work
 
 ## Latest CISA KEV & EPSS Snapshot
 <!-- KEV-INTEL-LIST:START -->
-_Last synced: 2027-01-01 03:44 WIB — Total KEV: **1883** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
+_Last synced: 2027-01-02 04:04 WIB — Total KEV: **1883** ([full dataset](https://github.com/skill-tzy/kev-epss-tracker))_
 
-- **`CVE-2026-160777`** — Halo Service Solutions / HaloPSA (added `2026-12-31`, EPSS `0.01446`)
+- **`CVE-2026-160777`** — Halo Service Solutions / HaloPSA (added `2026-12-31`, EPSS `0.08548`)
+- **`CVE-2026-149566`** — Broadcom / VMware vCenter (added `2026-12-30`, EPSS `0.04528`)
 - **`CVE-2026-160619`** — PaperCut / MF (added `2026-12-30`, EPSS `0.03891`)
-- **`CVE-2026-149566`** — Broadcom / VMware vCenter (added `2026-12-30`, EPSS `0.02206`)
+- **`CVE-2026-13403`** — Trellix / Trellix HX Console (added `2026-12-30`, EPSS `0.03171`)
 - **`CVE-2026-94182`** — PaperCut / PaperCut NG/MF (added `2026-12-30`, EPSS `0.01693`)
-- **`CVE-2026-13403`** — Trellix / Trellix HX Console (added `2026-12-30`, EPSS `0.01670`)
 <!-- KEV-INTEL-LIST:END -->
